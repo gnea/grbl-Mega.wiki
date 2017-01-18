@@ -22,6 +22,7 @@ In 2009, **Simen Svale Skogsrud** (**http://bengler.no/grbl**) graced the open-s
 ### Differences between the main Grbl for the Arduino Uno (328p) and the Mega2560 versions.
 
 - **Much larger buffers!** This means that Grbl will run faster and more efficient, particularly during demanding laser raster jobs.
+- the pinout of grbl on the Mega2560 is different to the pinout on the Uno. You will not be able to use a shield for an Arduino Uno out of the box!
 - But, otherwise exactly the same!
 
 -----
